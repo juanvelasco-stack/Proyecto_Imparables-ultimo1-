@@ -1,0 +1,2215 @@
+{
+  "sites": {
+    "hyb_cun7042": {
+      "last_processed_time": "2026-11-27T14:45:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:45:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "confirmed",
+          "started_at": "2026-11-25T14:15:00+00:00",
+          "last_seen_at": "2026-11-25T14:45:00+00:00",
+          "notified": true,
+          "last_load": null,
+          "last_soc": null,
+          "confirmed_at": "2026-11-25T14:45:00+00:00",
+          "comparacion_incidente": "offline"
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-25T14:00:00+00:00",
+        "load": null,
+        "soc": null
+      }
+    },
+    "hyb_cun7009": {
+      "last_processed_time": "2026-11-27T14:45:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:45:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": 1.0689480000000002,
+          "last_soc": 52.0
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:45:00+00:00",
+        "load": 1.0689480000000002,
+        "soc": 52.0
+      }
+    },
+    "hyb_boy7022": {
+      "last_processed_time": "2026-11-27T14:45:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:45:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": null,
+          "last_soc": null
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "confirmed",
+          "started_at": "2026-11-25T21:45:00+00:00",
+          "last_seen_at": "2026-11-25T22:15:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-25T22:15:00+00:00",
+          "comparacion_incidente": "carga=null SOC=null"
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:45:00+00:00",
+        "load": null,
+        "soc": null
+      }
+    },
+    "hyb_mag7002": {
+      "last_processed_time": "2026-11-27T14:45:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:45:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": null,
+          "last_soc": null
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "confirmed",
+          "started_at": "2026-11-27T11:15:00+00:00",
+          "last_seen_at": "2026-11-27T11:45:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-27T11:45:00+00:00",
+          "comparacion_incidente": "carga=null SOC=null"
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:45:00+00:00",
+        "load": null,
+        "soc": null
+      }
+    },
+    "hyb_los_tres_pinos_-_qch921": {
+      "last_processed_time": "2026-11-27T14:45:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:45:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": -0.23190899999999995,
+          "last_soc": 31.39999999999999
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:45:00+00:00",
+        "load": -0.23190899999999995,
+        "soc": 31.39999999999999
+      }
+    },
+    "hyb_gui7016": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": null,
+          "last_soc": 1.6000000000000003
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "confirmed",
+          "started_at": "2026-11-27T10:00:00+00:00",
+          "last_seen_at": "2026-11-27T10:30:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-27T10:30:00+00:00",
+          "comparacion_incidente": "carga=null"
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:30:00+00:00",
+        "load": null,
+        "soc": 1.6000000000000003
+      }
+    },
+    "hyb_plato_movil": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": null,
+          "last_soc": null
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "confirmed",
+          "started_at": "2026-11-24T20:30:00+00:00",
+          "last_seen_at": "2026-11-24T21:00:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-24T21:00:00+00:00",
+          "comparacion_incidente": "carga=null SOC=null red=null"
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:30:00+00:00",
+        "load": null,
+        "soc": null
+      }
+    },
+    "hyb_cad7011": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": null,
+          "last_soc": null
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "confirmed",
+          "started_at": "2026-11-24T20:30:00+00:00",
+          "last_seen_at": "2026-11-24T21:00:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-24T21:00:00+00:00",
+          "comparacion_incidente": "carga=null SOC=null red=null"
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:30:00+00:00",
+        "load": null,
+        "soc": null
+      }
+    },
+    "hyb_telefco_181": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "confirmed",
+          "started_at": "2026-11-24T20:30:00+00:00",
+          "last_seen_at": "2026-11-24T21:00:00+00:00",
+          "notified": true,
+          "last_load": null,
+          "last_soc": null,
+          "confirmed_at": "2026-11-24T21:00:00+00:00",
+          "comparacion_incidente": "offline"
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      }
+    },
+    "hyb_10_de_mayo_barillas_-_qch035": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": 2.326462,
+          "last_soc": 71.13300000000001
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "lifted",
+          "started_at": "2026-11-26T22:15:00+00:00",
+          "last_seen_at": "2026-11-26T22:45:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-26T22:45:00+00:00",
+          "comparacion_incidente": "carga=null",
+          "lifted_at": "2026-11-27T14:15:00+00:00"
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:30:00+00:00",
+        "load": 2.326462,
+        "soc": 71.13300000000001
+      }
+    },
+    "hyb_finca_mojarras_-_qtz137": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": true,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": true,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": true,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "confirmed",
+          "started_at": "2026-11-24T20:30:00+00:00",
+          "last_seen_at": "2026-11-24T21:00:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-24T21:00:00+00:00",
+          "comparacion_incidente": "carga=0kW"
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": 0.0,
+          "last_soc": 94.6
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:30:00+00:00",
+        "load": 0.0,
+        "soc": 94.6
+      }
+    },
+    "hyb_el_portalito_-_reu206": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": 4.092176000000001,
+          "last_soc": 96.6
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:30:00+00:00",
+        "load": 4.092176000000001,
+        "soc": 96.6
+      }
+    },
+    "hyb_politron_-_hn1973": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "confirmed",
+          "started_at": "2026-11-24T20:30:00+00:00",
+          "last_seen_at": "2026-11-24T21:00:00+00:00",
+          "notified": true,
+          "last_load": null,
+          "last_soc": null,
+          "confirmed_at": "2026-11-24T21:00:00+00:00",
+          "comparacion_incidente": "offline"
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      }
+    },
+    "hyb_isletas_-_hn726": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": true,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": true,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": true,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "confirmed",
+          "started_at": "2026-11-24T20:30:00+00:00",
+          "last_seen_at": "2026-11-24T21:00:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-24T21:00:00+00:00",
+          "comparacion_incidente": "carga=0kW"
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": 0.0,
+          "last_soc": 99.96700000000001
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:30:00+00:00",
+        "load": 0.0,
+        "soc": 99.96700000000001
+      }
+    },
+    "hyb_el_cajon_-_hn847": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": true,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": true,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": true,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": true,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "lifted",
+          "started_at": "2026-11-25T15:30:00+00:00",
+          "last_seen_at": "2026-11-25T16:00:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-25T16:00:00+00:00",
+          "comparacion_incidente": "carga=0kW",
+          "lifted_at": "2026-11-27T14:30:00+00:00"
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "observing",
+          "started_at": "2026-11-27T14:30:00+00:00",
+          "last_seen_at": "2026-11-27T14:30:00+00:00",
+          "notified": false,
+          "last_load": 0.0,
+          "last_soc": null
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "lifted",
+          "started_at": "2026-11-27T05:15:00+00:00",
+          "last_seen_at": "2026-11-27T05:45:00+00:00",
+          "notified": true,
+          "confirmed_at": "2026-11-27T05:45:00+00:00",
+          "comparacion_incidente": "red=null",
+          "lifted_at": "2026-11-27T14:30:00+00:00"
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:15:00+00:00",
+        "load": 0.0,
+        "soc": null
+      }
+    },
+    "hyb_chivana_-hn1039": {
+      "last_processed_time": "2026-11-27T14:30:00+00:00",
+      "recent_points": [
+        {
+          "time": "2026-11-27T14:00:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:15:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        },
+        {
+          "time": "2026-11-27T14:30:00+00:00",
+          "critical": {
+            "ALM-ENER-01": false,
+            "ALM-ENER-02": false,
+            "ALM-ENER-03": false,
+            "ALM-ENER-04": false,
+            "ALM-ENER-05": false,
+            "ALM-ENER-06": false,
+            "ALM-ENER-07": false,
+            "ALM-ENER-08": false,
+            "ALM-ENER-09": false,
+            "ALM-ENER-10": false,
+            "ALM-ENER-11": false,
+            "ALM-ENER-12": false
+          }
+        }
+      ],
+      "episodes": {
+        "ALM-ENER-01": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-02": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-03": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-04": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-05": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-06": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-07": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false,
+          "last_load": 1.9089600666666664,
+          "last_soc": 78.96700000000001
+        },
+        "ALM-ENER-08": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-09": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-10": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-11": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        },
+        "ALM-ENER-12": {
+          "status": "idle",
+          "started_at": null,
+          "last_seen_at": null,
+          "notified": false
+        }
+      },
+      "last_online": {
+        "time": "2026-11-27T14:30:00+00:00",
+        "load": 1.9089600666666664,
+        "soc": 78.96700000000001
+      }
+    }
+  }
+}
