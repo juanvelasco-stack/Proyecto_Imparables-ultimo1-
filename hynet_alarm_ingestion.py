@@ -1317,7 +1317,7 @@ def backfill_incident_comparisons(state: Dict[str, Any], alarms_path: Path) -> N
     if not alarms_path.exists():
         return
     snapshots: Dict[tuple, Dict[str, Any]] = {}
-    for line in alarms_path.read_text(encoding="utf-8").splitlines():
+    for line in alarms_path.read_text(encoding="utf-8-sig").splitlines():
         if not line.strip():
             continue
         event = json.loads(line)
@@ -2215,7 +2215,8 @@ def load_alarm_records(path: Path) -> List[Dict[str, Any]]:
     if not path.exists():
         return []
     records = []
-    for line in path.read_text(encoding="utf-8").splitlines():
+    # utf-8-sig tolera BOM (p. ej. archivos reescritos en Windows/PowerShell).
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
         if line.strip():
             records.append(json.loads(line))
     return records
@@ -2335,7 +2336,7 @@ def import_open_daily_alarms(alarms_dir: Path, year_path: Path, state: Dict[str,
     for daily in sorted(alarms_dir.glob("alarms_*.jsonl")):
         if not daily.name[7:15].isdigit() or len(daily.stem) != len("alarms_20261110"):
             continue
-        for line in daily.read_text(encoding="utf-8").splitlines():
+        for line in daily.read_text(encoding="utf-8-sig").splitlines():
             if not line.strip():
                 continue
             event = json.loads(line)
