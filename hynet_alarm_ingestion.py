@@ -124,7 +124,7 @@ ALARM_CATALOG: Dict[str, Dict[str, Any]] = {
     "ALM-ENER-06": {
         "name": "Carga caida con comunicacion activa",
         "default_severity": "critical",
-        "description": "Sitio off-grid, con comunicacion, y loadPower entre 0 y 0.05 kW. Un negativo no cuenta, salvo en Los Tres Pinos de 09:00 a 17:00. No exige SOC en 1%. En CUN7042 el cero solo cuenta de 05:00 a 16:00. En CUN7009 el cero cuenta de 04:00 a 01:00. En GUI7016 el cero cuenta de 05:00 a 15:00. En Los Tres Pinos el cero cuenta de 09:00 a 17:00.",
+        "description": "Sitio off-grid, con comunicacion, y loadPower entre 0 y 0.05 kW. Un negativo no cuenta, salvo en Los Tres Pinos de 09:00 a 17:00. No exige SOC en 1%. En CUN7042 el cero solo cuenta de 05:00 a 16:00. En CUN7009 el cero cuenta de 05:00 a 01:00. En GUI7016 el cero cuenta de 05:00 a 15:00. En Los Tres Pinos el cero cuenta de 09:00 a 17:00.",
     },
     "ALM-ENER-07": {
         "name": "Comunicacion perdida",
@@ -987,7 +987,7 @@ def point_load_down(site: Site, row: pd.Series, thresholds: Dict[str, Any]) -> b
     Sitio off-grid, con comunicacion y carga entre 0 y 0.05 kW.
     No exige SOC en 1%. Una carga negativa no abre, salvo en Los Tres Pinos
     de 09:00 a 17:00. En CUN7042 el cero solo cuenta de 05:00 a 16:00.
-    En CUN7009 el cero cuenta de 04:00 a 01:00. En GUI7016, de 05:00 a 15:00.
+    En CUN7009 el cero cuenta de 05:00 a 01:00. En GUI7016, de 05:00 a 15:00.
     En Los Tres Pinos el cero cuenta de 09:00 a 17:00.
     """
     if str(site.topology).upper().strip() != "OFF-GRID":
@@ -1114,7 +1114,7 @@ def site_counts_load_zero(site: Site, row: pd.Series) -> bool:
     if "cun7042" in site_key_text(site):
         return 5 * 60 <= minute_of_day <= 16 * 60
     if site_is_cun7009(site):
-        return minute_of_day >= 4 * 60 or minute_of_day <= 1 * 60
+        return minute_of_day >= 5 * 60 or minute_of_day <= 1 * 60
     if site_is_gui7016(site):
         return 5 * 60 <= minute_of_day <= 15 * 60
     if site_is_los_tres_pinos(site):
@@ -1138,9 +1138,15 @@ def site_expects_load_reading(site: Site, row: pd.Series) -> bool:
     return site_counts_load_zero(site, row)
 
 
-def site_expects_soc_reading(site: Site) -> bool:
-    """El SOC deberia llegar. En CUN7042 la bateria no comunica y el vacio no se marca."""
-    return "cun7042" not in site_key_text(site)
+def site_expects_soc_reading(site: Site, row: Optional[pd.Series] = None) -> bool:
+    """El SOC deberia llegar. En CUN7042 no comunica; en CUN7009 reposa de 01:00 a 06:00."""
+    if "cun7042" in site_key_text(site):
+        return False
+    if row is not None and site_is_cun7009(site):
+        minute_of_day = site_local_minute(site, row)
+        if 1 * 60 <= minute_of_day < 6 * 60:
+            return False
+    return True
 
 
 def site_is_on_grid(site: Site) -> bool:
@@ -1155,7 +1161,7 @@ def a11_missing_labels(site: Site, row: pd.Series, thresholds: Dict[str, Any]) -
     soc = safe_float(row["batteryStateOfCharge"]) if "batteryStateOfCharge" in row.index else None
     if load is None and site_expects_load_reading(site, row):
         labels.append("carga")
-    if soc is None and site_expects_soc_reading(site):
+    if soc is None and site_expects_soc_reading(site, row):
         labels.append("SOC")
     if site_is_on_grid(site):
         grid = safe_float(row["gridPower"]) if "gridPower" in row.index else None
@@ -1276,6 +1282,35 @@ def point_is_offline(row: pd.Series) -> bool:
     o la bateria estuviera sana.
     """
     return row_is_offline(row)
+
+
+def a07_suppressed_by_a11(site: Site, memory: Dict[str, Any]) -> bool:
+    """
+    Suprime apertura de A07 nueva si el sitio ya tiene A11 confirmada sin
+    telemetria principal (carga y SOC vacios, o solo carga en CUN7042).
+
+    Evita OTs diarias de COMM_LOST en sitios inactivos cuyo Edge oscila
+    online/offline sin datos (p. ej. MAG7002), manteniendo A07 activa si
+    A11 es solo parcial (p. ej. solo falta red en EL CAJON).
+    """
+    episodes = memory.get("episodes") or {}
+    a11 = episodes.get("ALM-ENER-11") or {}
+    if a11.get("status") not in ("confirmed", "lifted"):
+        return False
+    a07 = episodes.get("ALM-ENER-07") or {}
+    if a07.get("status") in ("confirmed", "lifted"):
+        return False
+    last_online = memory.get("last_online") or {}
+    if last_online:
+        load_missing = last_online.get("load") is None
+        soc_missing = last_online.get("soc") is None
+        if "cun7042" in site_key_text(site):
+            return load_missing
+        return load_missing and soc_missing
+    comp = str(a11.get("comparacion_incidente") or "")
+    if "cun7042" in site_key_text(site):
+        return "carga=null" in comp
+    return "carga=null" in comp and "SOC=null" in comp
 
 
 def stamp_last_online(episode: Dict[str, Any], memory: Dict[str, Any]) -> None:
@@ -1649,7 +1684,7 @@ def alarm_is_in_evaluation_window(
         if is_solar_window(row["time"], site, thresholds):
             return True
         soc = safe_float(row["batteryStateOfCharge"]) if "batteryStateOfCharge" in row.index else None
-        if site_expects_soc_reading(site) and soc is None:
+        if site_expects_soc_reading(site, row) and soc is None:
             return True
         return False
     if alarm_id in ("ALM-ENER-04", "ALM-ENER-05", "ALM-ENER-06", "ALM-ENER-09", "ALM-ENER-10"):
@@ -1880,7 +1915,7 @@ def advance_alarm_episode(
                 + (
                     ", solo de 05:00 a 16:00 hora del sitio"
                     if "cun7042" in site_key_text(site)
-                    else ", solo de 04:00 a 01:00 hora del sitio"
+                    else ", solo de 05:00 a 01:00 hora del sitio"
                     if site_is_cun7009(site)
                     else ", solo de 05:00 a 15:00 hora del sitio"
                     if site_is_gui7016(site)
@@ -1898,7 +1933,7 @@ def advance_alarm_episode(
             "site_down_definition": (
                 "loadPower entre 0 y 0.05 kW, o negativo, de 09:00 a 17:00"
                 if site_is_los_tres_pinos(site)
-                else "loadPower entre 0 y 0.05 kW de 04:00 a 01:00"
+                else "loadPower entre 0 y 0.05 kW de 05:00 a 01:00"
                 if site_is_cun7009(site)
                 else "loadPower entre 0 y 0.05 kW de 05:00 a 16:00"
                 if "cun7042" in site_key_text(site)
@@ -2154,7 +2189,7 @@ def process_new_samples(
         flags = {}
         for alarm_id, check in checks:
             if alarm_id == "ALM-ENER-07":
-                flags[alarm_id] = point_is_offline(row)
+                flags[alarm_id] = point_is_offline(row) and not a07_suppressed_by_a11(site, memory)
             else:
                 flags[alarm_id] = check(site, row, thresholds)
         if not row_is_offline(row):

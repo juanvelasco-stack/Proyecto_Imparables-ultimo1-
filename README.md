@@ -43,7 +43,8 @@ Piloto operativo de **ingesta de telemetría HYNET** y **generación de alarmas 
 - **A12:** solo CUN7009 y GUI7016, 15:00–&lt;19:00, SOC ≤ 1%, severidad **MAJOR**. A01–A11 = **CRITICAL**.
 - **GUI7016:** carga esperada 05:00–15:00; solar desde 05:00 hasta &lt;16:00. Hay duda de negocio sobre A12 si el sitio no opera de noche (solar ~4am–4pm) — validar antes de quitar.
 - **Ventana ≠ recuperación.** Fuera del horario de evaluación no se cierra un incidente confirmado (evita OT diaria por el mismo síntoma, p. ej. GUI7016 A11). El cierre solo cuenta **dentro** de ventana + 30 min sanos.
-- **A07 (COMM_LOST)** no tiene ventana: cierra cuando vuelve online + 30 min sanos, a cualquier hora.
+- **A07 (COMM_LOST)** no tiene ventana: cierra cuando vuelve online + 30 min sanos, a cualquier hora. No abre `A07` nueva si el sitio ya tiene `A11` confirmada sin telemetría principal (`carga=null` y `SOC=null`, o `carga=null` en `CUN7042`; evita OTs diarias por Edge oscilante en sitios inactivos como `MAG7002`). Si `A11` es solo parcial (p. ej. solo `red=null`), `A07` sí abre normal.
+- **CUN7009 (madrugada):** carga esperada `05:00–01:00` y `SOC` en A11 ignorado de `01:00` a `06:00` (reposo nocturno).
 - **JSONL al cerrar:** `status=normal` y `requiere_ot=false`. Tras **15 min** se elimina la línea. `lifted` es solo memoria interna (`alarm_state.json`), no va al JSONL.
 - Payload HYBRAIN: campo `topología` **con tilde**, `severidad` en mayúsculas, **sin** `equipo`.
 - `SITIOS.xlsx` vive **dentro** de `hynet_alarm_ingestion/` (no en el padre).
@@ -338,5 +339,7 @@ API base: `https://api.stellar.newsunroad.com/api/v0`
 - Formulario NOC de operación creado.
 - Ventanas horarias: fuera de ventana no cierra incidente ni OT nueva; A07 sí cierra a cualquier hora.
 - Cierre JSONL: `normal` + `requiere_ot=false`; borrado tras 15 min de gracia.
+- CUN7009: ventana de descanso en madrugada (`SOC` A11 ignorado 01:00–06:00; carga 05:00–01:00).
+- A07 suprimida cuando ya existe A11 confirmada sin telemetría principal (`carga=null` y `SOC=null`), manteniendo A07 en A11 parcial.
 
-Última actualización de este README: **2026-11-27**.
+Última actualización de este README: **2026-12-02**.
